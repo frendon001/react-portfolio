@@ -1,13 +1,12 @@
 import React from 'react';
-import { Redirect } from 'react-router-dom';
 
 import Skills from './Skills';
 import myPortfolioData from './data/myPortfolioData.json';
 
 const { projects } = myPortfolioData;
 
-function ProjectDetails({match}) {
-  const { id } = match.params;
+function ProjectDetails({ projectId }) {
+  const id = projectId;
   if(projects[id]){
     const project = projects[id];
     const projectDetailsStyle = {
@@ -45,7 +44,7 @@ function ProjectDetails({match}) {
       </> 
     );
   } else {
-    return <Redirect to="/" />;
+    return null;
   }
 }
 

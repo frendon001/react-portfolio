@@ -1,10 +1,11 @@
+'use client';
+
 import React, { Component } from 'react';
 
 import Header from '../Header';
 import Menu from '../Menu';
 import ProjectDetails from '../ProjectDetails';
 import Footer from '../Footer';
-import ScrollToTop from '../ScrollToTop';
 
 class ProjectPage extends Component {
   componentDidMount () {
@@ -15,14 +16,13 @@ class ProjectPage extends Component {
     window.scrollTo(0, 0);
   }
   render() {
-    const match = this.props.match;
     return (
-      <ScrollToTop>
+      <div id="app-wrapper" className="page-wrapper">
         <Header/>
         <Menu/>
-        <ProjectDetails match={match}/>
+        <ProjectDetails projectId={this.props.projectId}/>
         <Footer/>
-      </ScrollToTop>
+      </div>
     );
   }
 }
