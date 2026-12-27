@@ -7,6 +7,13 @@ Personal portfolio website built with Next.js, React, and TypeScript. The applic
 - Node.js 24
 - npm 11
 
+With nvm, select the project version before installing dependencies:
+
+```bash
+nvm install
+nvm use
+```
+
 ## Getting Started
 
 Install dependencies:
