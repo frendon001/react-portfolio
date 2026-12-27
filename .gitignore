@@ -22,3 +22,8 @@ yarn-error.log*
 
 .sass-cache/
 *.eslintrc.json
+
+# next.js build output
+.next
+next-env.d.ts
+*.tsbuildinfo
